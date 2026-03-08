@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_reminder_setup.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_reminder_setup.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_settings.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_item_task.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_task_creation.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_task_creation.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/drawable_card_background.xml.flat",
+        "source": "com.studyplanner.app-main-41:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_activity_main.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_statistics.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_dashboard.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/drawable_bg_accent_button.xml.flat",
+        "source": "com.studyplanner.app-main-41:/drawable/bg_accent_button.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.studyplanner.app-main-41:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_fragment_calendar.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.studyplanner.app-main-41:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.studyplanner.app-merged_res-39:/layout_item_subject_stat.xml.flat",
+        "source": "com.studyplanner.app-main-41:/layout/item_subject_stat.xml"
+    }
+]
